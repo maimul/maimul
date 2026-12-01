@@ -57,10 +57,10 @@ I run **[Teh C Labs](https://tehclabs.my)** ([@TehCLabs](https://github.com/TehC
 Real problems from real work, written up like newspaper features on [my blog](https://maimul.github.io/blog/).
 
 <!-- BLOG-POST-LIST:START -->
+- [My Name Was on the Commit. That Proved Nothing.](https://maimul.github.io/blog/023-git-commit-signing-end-to-end/) · <sub>Dec 1, 2026</sub>
 - [The Runner Job](https://maimul.github.io/blog/022-bring-your-own-runner/) · <sub>Nov 29, 2026</sub>
 - [Cost One Workflow, Then Size the Cluster](https://maimul.github.io/blog/021-cost-one-workflow-then-size-the-cluster/) · <sub>Nov 13, 2026</sub>
 - [Claude Code, in Plain Words](https://maimul.github.io/blog/006-claude-code-in-plain-words/) · <sub>Nov 13, 2026</sub>
-- [The Deploy That Went Green and Shipped Nothing](https://maimul.github.io/blog/005-deploy-green-shipped-nothing/) · <sub>Oct 26, 2026</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
